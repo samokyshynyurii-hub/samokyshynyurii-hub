@@ -11,7 +11,9 @@ By day I work as a **Business Process Automation Manager** — automating real b
 - 🔌 **API integrations** — connect your store, carrier and tools so data moves on its own
 - 🐍 **Custom Python scripts** — any repetitive task you do every day, done in one click
 
-### Featured project
+### Featured projects
+
+**[Device Logistics App](https://github.com/samokyshynyurii-hub/logistics-app-case)** (case study, production) — one desktop app that takes a company phone order from a Google Sheet to a FedEx box: barcode scan, carrier portal bot with 2FA, 4x6 thermal labels, FedEx API, inventory and a dashboard. Used by a whole shipping team every day.
 
 **[ShipBot](https://github.com/samokyshynyurii-hub/shipbot-demo)** — turns a store's orders CSV into ready-to-print FedEx shipping labels in seconds.
 Groups items into one parcel per order, catches missing addresses before you pay for a label, never creates duplicates, and writes a clear report.
