@@ -2,6 +2,8 @@
 
 **I automate the boring parts of running an online store** — orders, shipping labels, spreadsheets and API integrations — so small business owners get their evenings back.
 
+By day I work as a **Business Process Automation Manager** — automating real business workflows is my everyday job. Evenings and weekends I build custom automation tools for online sellers.
+
 ### What I can do for you
 
 - 📦 **Shipping automation** — orders export → ready-to-print FedEx labels, address checks, tracking numbers
