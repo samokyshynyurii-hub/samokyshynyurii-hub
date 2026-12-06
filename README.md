@@ -28,4 +28,4 @@ Groups items into one parcel per order, catches missing addresses before you pay
 
 ---
 
-📬 **Want something automated?** Open an issue on any of my repos or message me — I reply within 24 hours.
+📬 **Want something automated?** [Order on Fiverr](https://www.fiverr.com/automate_yuri), open an issue on any of my repos, or message me — I reply within 24 hours.
