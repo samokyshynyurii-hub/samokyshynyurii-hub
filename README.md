@@ -38,6 +38,14 @@ catches missing addresses <b>before</b> you pay for a label, never creates dupli
 generation and Telegram bots. A router picks the right model for every request.
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/samokyshynyurii-hub/shopify-sheets-sync"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/shopify-sheets-sync/main/media/shopify-sheets-thumbnail.png" alt="Shopify to Sheets"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/shopify-sheets-sync">Shopify → Sheets</a></b> · <i>open-source demo</i>
+<br>A messy Shopify orders export → a clean sales dashboard in Google Sheets or Excel: daily sales, top products,
+late shipments and pending payments flagged. Re-run anytime — no duplicates.
+</td>
+</tr>
 </table>
 
 ### How I work
