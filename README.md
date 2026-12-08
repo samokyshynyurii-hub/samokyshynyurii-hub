@@ -1,22 +1,43 @@
 # Hi, I'm Yurii 👋
 
-**I automate the boring parts of running an online store** — orders, shipping labels, spreadsheets and API integrations — so small business owners get their evenings back.
+**I automate the boring parts of running an online store** — orders, shipping labels, spreadsheets, API integrations
+and now AI assistants — so small business owners get their evenings back.
 
-By day I work as a **Business Process Automation Manager** — automating real business workflows is my everyday job. Evenings and weekends I build custom automation tools for online sellers.
+By day I work as a **Business Process Automation Manager** — automating real business workflows is my everyday job.
+Evenings and weekends I build custom automation tools for online sellers.
 
 ### What I can do for you
 
 - 📦 **Shipping automation** — orders export → ready-to-print FedEx labels, address checks, tracking numbers
 - 📊 **Spreadsheet & CSV automation** — clean, merge and transform Excel/CSV files, generate reports
 - 🔌 **API integrations** — connect your store, carrier and tools so data moves on its own
+- 🤖 **AI for your business** — an assistant that answers from *your* catalog and documents, Telegram bots,
+  or a private AI that runs on your own computer so customer data never leaves it
 - 🐍 **Custom Python scripts** — any repetitive task you do every day, done in one click
 
 ### Featured projects
 
-**[Device Logistics App](https://github.com/samokyshynyurii-hub/logistics-app-case)** (case study, production) — one desktop app that takes a company phone order from a Google Sheet to a FedEx box: barcode scan, carrier portal bot with 2FA, 4x6 thermal labels, FedEx API, inventory and a dashboard. Used by a whole shipping team every day.
-
-**[ShipBot](https://github.com/samokyshynyurii-hub/shipbot-demo)** — turns a store's orders CSV into ready-to-print FedEx shipping labels in seconds.
-Groups items into one parcel per order, catches missing addresses before you pay for a label, never creates duplicates, and writes a clear report.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/samokyshynyurii-hub/logistics-app-case"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/logistics-app-case/main/screenshots/2-ship.png" alt="Device Logistics App"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/logistics-app-case">Device Logistics App</a></b> · <i>production</i>
+<br>From a Google Sheet order to a FedEx box in one app: barcode scan, carrier portal bot with 2FA, 4x6 labels,
+FedEx API, inventory. Used by a whole shipping team every day.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/samokyshynyurii-hub/shipbot-demo"><b>📦 ShipBot</b></a> · <i>open-source demo</i>
+<br><br>A store's orders CSV → ready-to-print FedEx labels in seconds. Groups items into one parcel per order,
+catches missing addresses <b>before</b> you pay for a label, never creates duplicates, writes a clear report.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/samokyshynyurii-hub/local-ai-mac"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/local-ai-mac/main/docs/screenshots/models.jpg" alt="Local AI"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/local-ai-mac">Local AI</a></b> · <i>open source</i>
+<br>A private AI assistant that runs fully offline on a 16 GB Mac: chat, documents, photos, voice, image
+generation and Telegram bots. A router picks the right model for every request.
+</td>
+</tr>
+</table>
 
 ### How I work
 
@@ -26,7 +47,8 @@ Groups items into one parcel per order, catches missing addresses before you pay
 
 ### Tools
 
-`Python` · `REST APIs` · `CSV / Excel` · `FedEx API` · `Shopify / Etsy exports` · `Git`
+`Python` · `REST APIs` · `CSV / Excel` · `FedEx API` · `Shopify / Etsy exports` · `Selenium` · `Google Sheets API` ·
+`Local LLMs (Ollama)` · `Telegram bots` · `Swift / macOS` · `Git`
 
 ---
 
