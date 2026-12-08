@@ -26,8 +26,9 @@ Evenings and weekends I build custom automation tools for online sellers.
 FedEx API, inventory. Used by a whole shipping team every day.
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/samokyshynyurii-hub/shipbot-demo"><b>📦 ShipBot</b></a> · <i>open-source demo</i>
-<br><br>A store's orders CSV → ready-to-print FedEx labels in seconds. Groups items into one parcel per order,
+<a href="https://github.com/samokyshynyurii-hub/shipbot-demo"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/shipbot-demo/main/media/shipbot-card.png" alt="ShipBot"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/shipbot-demo">ShipBot</a></b> · <i>open-source demo</i>
+<br>A store's orders CSV → ready-to-print FedEx labels in seconds. Groups items into one parcel per order,
 catches missing addresses <b>before</b> you pay for a label, never creates duplicates, writes a clear report.
 </td>
 <td width="33%" valign="top">
