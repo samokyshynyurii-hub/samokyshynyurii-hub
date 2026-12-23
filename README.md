@@ -45,6 +45,12 @@ generation and Telegram bots. A router picks the right model for every request.
 <br>A messy Shopify orders export → a clean sales dashboard in Google Sheets or Excel: daily sales, top products,
 late shipments and pending payments flagged. Re-run anytime — no duplicates.
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/samokyshynyurii-hub/sheet-crm-mcp"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/sheet-crm-mcp/main/docs/find.png" alt="Claude + Google Sheet CRM"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/sheet-crm-mcp">Claude + Google Sheet CRM</a></b> · <i>demo</i>
+<br>A small MCP connector: ask Claude "find David's phone" or "add Anna as a new contact" and it works with your
+Google Sheet. Search and add only, duplicates refused, nothing can be deleted. Runs on Cloudflare Workers.
+</td>
 </tr>
 </table>
 
@@ -57,7 +63,7 @@ late shipments and pending payments flagged. Re-run anytime — no duplicates.
 ### Tools
 
 `Python` · `REST APIs` · `CSV / Excel` · `FedEx API` · `Shopify / Etsy exports` · `Selenium` · `Google Sheets API` ·
-`Local LLMs (Ollama)` · `Telegram bots` · `Swift / macOS` · `Git`
+`Local LLMs (Ollama)` · `MCP / Claude connectors` · `Cloudflare Workers` · `Telegram bots` · `Swift / macOS` · `Git`
 
 ---
 
