@@ -20,10 +20,10 @@ Evenings and weekends I build custom automation tools for online sellers.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/samokyshynyurii-hub/logistics-app-case"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/logistics-app-case/main/screenshots/2-ship.png" alt="Device Logistics App"></a>
-<br><b><a href="https://github.com/samokyshynyurii-hub/logistics-app-case">Device Logistics App</a></b> · <i>production</i>
-<br>From a Google Sheet order to a FedEx box in one app: barcode scan, carrier portal bot with 2FA, 4x6 labels,
-FedEx API, inventory. Used by a whole shipping team every day.
+<a href="https://github.com/samokyshynyurii-hub/logistics-app-case"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/logistics-app-case/main/screenshots/2-ship.png" alt="FedEx API Shipping"></a>
+<br><b><a href="https://github.com/samokyshynyurii-hub/logistics-app-case">FedEx API Shipping</a></b> · <i>case study</i>
+<br>An internal app I built at my day job to send out company phones: barcode scan, carrier portal bot, 4x6 labels, FedEx API
+and inventory. No code is shared, and the screens use made-up data. Not affiliated with FedEx.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/samokyshynyurii-hub/shipbot-demo"><img src="https://raw.githubusercontent.com/samokyshynyurii-hub/shipbot-demo/main/media/shipbot-card.png" alt="ShipBot"></a>
